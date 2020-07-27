@@ -4,9 +4,10 @@
 [en-US](#en-US)
 
 [ru-RU](#ru-RU)
-### alternative version
+### alternative versions
 ![Alternate](https://github.com/artegoser/Large-File-Library/blob/master/imgs/installation_guide/alternate.gif)
 
+![Alternate2](https://github.com/artegoser/Large-File-Library/blob/master/imgs/installation_guide/LFL.py.gif)
 ## en-US
 1. Download [latest version](https://github.com/artegoser/Large-File-Library/releases/latest) or [compile yourself](https://github.com/artegoser/Large-File-Library/tree/master/LFL_src)
 **(If you know how to add folders to PATH, then just add the folder where LFL.exe is located, **if not**, go to the next item)**
